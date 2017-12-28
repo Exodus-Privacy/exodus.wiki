@@ -1,2 +1,5 @@
 # Welcome to the εxodus wiki!
-* [Infrastructure](Infrastructure)
+
+## Documentation
+* [REST API documentation](REST API)
+* [Infrastructure overview](Infrastructure)
