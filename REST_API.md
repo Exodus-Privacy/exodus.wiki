@@ -40,3 +40,25 @@
         [edited]
 }
 ```
+
+## Get reports of a specific application
+`GET` https://reports.exodus-privacy.eu.org/api/search/<application handle> returns `JSON`
+```
+{
+    "app.greyshirts.firewall": {
+        "name": "NoRoot Firewall", 
+        "reports": [
+            {
+                "updated_at": "2017-12-28T01:17:50.638Z", 
+                "downloads": "1,000,000+ downloads", 
+                "trackers": [27], 
+                "creation_date": "2017-12-28T01:17:50.605Z", 
+                "version_code": "41", 
+                "version": "3.0.1", 
+                "id": 57
+            }
+        ], 
+        "creator": "Grey Shirts"
+    }
+}
+```
