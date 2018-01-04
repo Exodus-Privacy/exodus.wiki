@@ -42,7 +42,7 @@
 ```
 
 ## Get reports of a specific application
-`GET` https://reports.exodus-privacy.eu.org/api/search/<application handle> returns `JSON`
+`GET` https://reports.exodus-privacy.eu.org/api/search/[application handle] returns `JSON`
 ```
 {
     "app.greyshirts.firewall": {
