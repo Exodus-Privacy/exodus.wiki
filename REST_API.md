@@ -1,4 +1,6 @@
 # REST API documentation
+## Terms of use
+> **This API is provided as is and Exodus Privacy or its members could not be responsive in any case.**
 
 ## Get the list of trackers
 `GET` https://reports.exodus-privacy.eu.org/api/trackers returns `JSON`
