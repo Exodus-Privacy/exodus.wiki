@@ -2,6 +2,20 @@
 ## Terms of use
 > **This API is provided as is and Exodus Privacy or its members could not be responsive in any case.**
 
+## API key
+In order to use this REST API, you have to request an API key. To do so, please send an email specifying:
+* a username
+* an email address (in order to tell you if something wrong has been done with your key)
+* a short description of your project
+
+Send it send to [bureau@exodus-privacy.eu.org](mailto:bureau@exodus-privacy.eu.org?subject=Exodus API key). Then, you will receive a temporary password you will have to change _asap_ and your API key.
+
+### How to use it?
+For clients to authenticate, the API key should be included in the `Authorization` HTTP header. The key should be prefixed by the string literal "Token", with whitespace separating the two strings. For example:
+```
+Authorization: Token 9944b09199c62bcf9418ad846dd0e4bbdfc6ee4b
+```
+
 ## Get the list of trackers
 `GET` https://reports.exodus-privacy.eu.org/api/trackers returns `JSON`
 ```
@@ -77,25 +91,3 @@ Replace `com.app.handle` by the application handle.
 }
 ```
 
-## Get the list of reports **DEPRECATED**
-`GET` https://reports.exodus-privacy.eu.org/api/reports returns `JSON`
-```
-{
-    "applications": {
-        "app.greyshirts.firewall": {
-            "name": "NoRoot Firewall", 
-            "reports": [
-                {
-                    "updated_at": "2017-12-28T01:17:50.638Z", 
-                    "downloads": "1,000,000+ downloads", 
-                    "trackers": [27], 
-                    "creation_date": "2017-12-28T01:17:50.605Z", 
-                    "version_code": "41", 
-                    "version": "3.0.1", "id": 57
-                }
-            ], 
-            "creator": "Grey Shirts"
-        },
-        [edited]
-}
-```
