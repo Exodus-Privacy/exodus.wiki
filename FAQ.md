@@ -33,3 +33,8 @@ Refresh only reports `2` and `4`:
 ```
 python manage.py refreshstaticanalysis 2 4 --trackers --settings=exodus.settings.dev
 ```
+
+### How to dump reports?
+```
+python manage.py dumpdata --exclude=auth --exclude=contenttypes --exclude=authtoken --exclude=analysis_query --exclude=sessions --exclude=admin --settings=exodus.settings.production > /tmp/dump.json
+```
