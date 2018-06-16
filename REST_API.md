@@ -70,7 +70,7 @@ Authorization: Token 9944b09199c62bcf9418ad846dd0e4bbdfc6ee4b
 
 ## Get reports of a specific application
 `GET` https://reports.exodus-privacy.eu.org/api/search/com.app.handle returns `JSON`
-Replace `com.app.handle` by the application handle.
+Replace `com.app.handle` with the application handle.
 ```
 {
     "app.greyshirts.firewall": {
