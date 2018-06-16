@@ -8,7 +8,7 @@ In order to use this REST API, you have to request an API key. To do so, please 
 * an email address (in order to tell you if something wrong has been done with your key)
 * a short description of your project
 
-Send it send to [bureau@exodus-privacy.eu.org](mailto:bureau@exodus-privacy.eu.org). Then, you will receive a temporary password you will have to change _asap_ and your API key.
+Send it send to [bureau@exodus-privacy.eu.org](mailto:bureau@exodus-privacy.eu.org). Then, you will receive your API key.
 
 ### How to use it?
 For clients to authenticate, the API key should be included in the `Authorization` HTTP header. The key should be prefixed by the string literal "Token", with whitespace separating the two strings. For example:
