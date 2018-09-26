@@ -38,3 +38,8 @@ python manage.py refreshstaticanalysis 2 4 --trackers --settings=exodus.settings
 ```
 python manage.py dumpdata --exclude=auth --exclude=contenttypes --exclude=authtoken --exclude=analysis_query --exclude=sessions --exclude=admin --settings=exodus.settings.production > /tmp/dump.json
 ```
+
+### How to dump tracker?
+```
+$ (venv) python manage.py dumpdata trackers --settings=exodus.settings.production > /tmp/trackers.json
+```
