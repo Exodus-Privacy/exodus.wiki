@@ -90,4 +90,24 @@ Replace `com.app.handle` with the application handle.
     }
 }
 ```
-
+## Get flatten detailed reports for a given handle
+`GET` https://reports.exodus-privacy.eu.org/api/search/com.app.handle/details returns `JSON`
+Replace `com.app.handle` with the application handle.
+```
+[{
+  "uaid": "A3509D616FEEF571171CFF5FA2C5E52AB14B0F2E",
+  "updated": "2018-08-16T16:53:11.575Z",
+  "apk_hash": "a0725666e702b76653dc600430a7e87ecee9e9e7c07c02a88391bcbf60adb652",
+  "downloads": "",
+  "version_code": "137",
+  "report": 380,
+  "created": "2017-11-24T17:06:54.048Z",
+  "trackers": [],
+  "app_name": "",
+  "icon_hash": "133488413146636779444378132657184449536",
+  "creator": "",
+  "version_name": "0.15.8",
+  "handle": "org.smssecure.smssecure"
+},
+...]
+```
