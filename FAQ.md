@@ -25,6 +25,18 @@ The `refreshstaticanalysis` command has the following options:
 The `--clist` option is useful if you change the way you extract Java classes from an APK.
 
 #### Examples
+
+Launching `venv` (virtual environment)
+* connect on the backend machine and become user `exodus`
+``` su - exodus```
+* launch the virtual environment
+```% source venv/bin/activate```
+* your prompt change and become
+`` $ (venv)```
+* go to the `exodus` directory
+```$ (venv) cd exodus```
+* there you'll find the `manage.py` python script.
+
 Refresh all reports:
 ```
 python manage.py refreshstaticanalysis --all --trackers --settings=exodus.settings.dev
@@ -42,4 +54,22 @@ python manage.py dumpdata --exclude=auth --exclude=contenttypes --exclude=authto
 ### How to dump trackers?
 ```
 $ (venv) python manage.py dumpdata trackers --settings=exodus.settings.production > /tmp/trackers.json
+```
+
+### How to count how many apps has been analysed and reports generated?
+
+```
+(venv) ~/exodus$ cd exodus/
+(venv) ~/exodus/exodus$ python manage.py shell  --settings=exodus.settings.production
+Python 3.5.3 (default, Jan 19 2017, 14:11:04)
+Type 'copyright', 'credits' or 'license' for more information
+IPython 6.2.1 -- An enhanced Interactive Python. Type '?' for help.
+ 
+In [1]: from reports.models import *
+ 
+In [2]: Application.objects.values('handle').distinct().count()
+Out[2]: 34844
+ 
+In [3]: Report.objects.all().count()
+Out[3]: 38394
 ```
