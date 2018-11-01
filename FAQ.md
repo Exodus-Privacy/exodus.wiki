@@ -26,22 +26,30 @@ The `--clist` option is useful if you change the way you extract Java classes fr
 
 #### Examples
 
-Launching `venv` (virtual environment)
-* connect on the backend machine and become user `exodus`
+### Launching `venv` (virtual environment)
+* connect on the backend machine and become user `exodus`:
+
 ``` su - exodus```
-* launch the virtual environment
+
+* launch the virtual environment:
+
 ```% source venv/bin/activate```
-* your prompt change and become
-`` $ (venv)```
-* go to the `exodus` directory
+
+* your prompt change and become:
+
+``` $ (venv)```
+
+* go to the `exodus` directory:
+
 ```$ (venv) cd exodus```
+
 * there you'll find the `manage.py` python script.
 
-Refresh all reports:
+### Refresh all reports:
 ```
 python manage.py refreshstaticanalysis --all --trackers --settings=exodus.settings.dev
 ```
-Refresh only reports `2` and `4`:
+### Refresh only reports `2` and `4`:
 ```
 python manage.py refreshstaticanalysis 2 4 --trackers --settings=exodus.settings.dev
 ```
